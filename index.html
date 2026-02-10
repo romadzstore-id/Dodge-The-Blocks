@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dodge The Blocks</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Menu Awal -->
+        <div id="menu" class="screen">
+            <div class="menu-content">
+                <h1 class="game-title">
+                    <i class="fas fa-cube"></i> DODGE THE BLOCKS
+                </h1>
+                <div class="game-description">
+                    Hindari balok yang jatuh dari atas layar!<br>
+                    Gunakan tombol panah kiri dan kanan untuk bergerak.
+                </div>
+                
+                <div class="high-score-container">
+                    <i class="fas fa-trophy"></i>
+                    <span>High Score: <span id="high-score-display">0</span></span>
+                </div>
+                
+                <button id="start-btn" class="btn">
+                    <i class="fas fa-play"></i> START GAME
+                </button>
+                
+                <div class="instructions">
+                    <h3><i class="fas fa-info-circle"></i> Petunjuk Bermain:</h3>
+                    <ul>
+                        <li><i class="fas fa-arrow-left"></i> <span>Tombol Kiri:</span> Gerakkan pemain ke kiri</li>
+                        <li><i class="fas fa-arrow-right"></i> <span>Tombol Kanan:</span> Gerakkan pemain ke kanan</li>
+                        <li><i class="fas fa-running"></i> <span>Tujuan:</span> Hindari balok yang jatuh selama mungkin</li>
+                        <li><i class="fas fa-bolt"></i> <span>Tantangan:</span> Kecepatan balok semakin meningkat seiring waktu</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Area Permainan -->
+        <div id="game" class="screen hidden">
+            <div class="game-header">
+                <div class="score-container">
+                    <i class="fas fa-star"></i>
+                    <span>Score: <span id="score">0</span></span>
+                </div>
+                <div class="level-container">
+                    <i class="fas fa-tachometer-alt"></i>
+                    <span>Level: <span id="level">1</span></span>
+                </div>
+                <div class="lives-container">
+                    <i class="fas fa-heart"></i>
+                    <span>Lives: <span id="lives">3</span></span>
+                </div>
+            </div>
+            
+            <canvas id="game-canvas"></canvas>
+            
+            <div class="controls-info">
+                <div class="control-key">
+                    <i class="fas fa-arrow-left"></i>
+                    <span>KIRI</span>
+                </div>
+                <div class="control-key">
+                    <i class="fas fa-arrow-right"></i>
+                    <span>KANAN</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Game Over Screen -->
+        <div id="game-over" class="screen hidden">
+            <div class="game-over-content">
+                <h1><i class="fas fa-skull-crossbones"></i> GAME OVER</h1>
+                <div class="final-score">
+                    <i class="fas fa-medal"></i>
+                    <span>Score Akhir: <span id="final-score">0</span></span>
+                </div>
+                <div class="final-level">
+                    <i class="fas fa-chart-line"></i>
+                    <span>Level Tercapai: <span id="final-level">1</span></span>
+                </div>
+                <div class="time-survived">
+                    <i class="fas fa-clock"></i>
+                    <span>Bertahan: <span id="time-survived">0</span> detik</span>
+                </div>
+                
+                <div class="game-over-buttons">
+                    <button id="restart-btn" class="btn">
+                        <i class="fas fa-redo"></i> MAIN LAGI
+                    </button>
+                    <button id="menu-btn" class="btn btn-secondary">
+                        <i class="fas fa-home"></i> MENU UTAMA
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Dodge The Blocks &copy; 2023 | Dibuat dengan <i class="fas fa-heart"></i> untuk pemula JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
